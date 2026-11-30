@@ -1,0 +1,10 @@
+node_modules/
+server/dist/
+server/coy.db
+server/coy.db-shm
+server/coy.db-wal
+server/src/coy.db
+server/src/coy.db-shm
+server/src/coy.db-wal
+client/dist/
+.env
